@@ -10,7 +10,7 @@ In the past few months I have been learning to code and aim to someday get a job
 I have made this GitHub to showcase projects I have built along the way. 🔍
 
 * 🌍  I'm based in London, United Kingdom
-* 🧠  I'm currently learning back-end web development, including Node.js and Express.js.
+* 🧠  I'm currently learning data analysis using Python and NumPy and Pandas.
 * 💻 Below I've listed the technologies I've explored so far!
 
 <p align="left">
