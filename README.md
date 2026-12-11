@@ -1,9 +1,6 @@
 Hello 👋 My name is Niamh
 ==============================================================================================================================
 
-(Aspiring) Developer
-
-------------------
 
 I am a Maths graduate from the University of Birmingham. 📕 <br/>
 In the past few months I have been learning to code and aim to someday get a job within the tech industry. 🏢 <br/>
